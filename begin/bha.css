@@ -1,0 +1,27 @@
+h1{
+    text-align: center;
+    font-size: 500%;
+    background-color: rgb(231, 13, 9);
+}
+.small{
+    width: 30%;
+    height: 300px;
+    margin-left: 2%;
+}
+body{
+    background-color:rgb(78,2,2) ;
+}
+img{
+    border:3px white solid;
+    border-radius: 50px;
+}
+.madium{
+    width: 45%; 
+    height: 500px;
+    margin-left: 3%;
+}
+.large{
+    width: 90%;
+    height: 700px;
+    margin-left: 5%;
+}

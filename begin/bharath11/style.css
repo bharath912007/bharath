@@ -1,0 +1,80 @@
+body{
+    padding: 0;
+    margin:0;
+    background-color: rgb(103, 141, 70);
+}
+.logo{
+    width:80px;
+}
+header{
+    background-color:rgb(12, 237, 184);
+    height:90px;
+    padding: 10px;
+    display: flex;
+
+}
+h1{
+    margin-top:30px;
+    margin-left: 10px;
+}
+ul{
+    margin-top:3%;
+    margin-left:55%;
+    list-style-type: none;
+    color:white;
+}
+li{
+    display: inline;
+    padding-right: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:large;
+    cursor: pointer;
+}
+.para1{
+    text-align: center;
+    background-color: rgb(230, 230, 222);
+    padding: 20px;
+}
+#Product1{
+    display: flex;
+    justify-content: space-around;
+}
+.pro1{
+    text-align: center;
+    padding: 10px;
+    margin:10px;
+    border: 2px solid;
+    border-radius: 20px;
+    cursor:zoom-in;
+    border-color: rgb(169, 198, 184);
+}
+.pro1:hover{
+    box-shadow: 4px 4px 4px  skyblue;
+}
+button{
+     background-color:rgb(2, 50, 243);
+     color:white;
+     border-radius:20px;
+     padding: 10px;
+     border-color:white;
+     cursor:progress;
+}
+button:hover{
+    color:darkblue ;
+    background-color: white;
+}
+.pro2{
+   text-align: center;
+    padding: 10px;
+    margin:10px;
+    border: 2px solid;
+    border-radius: 20px;
+    cursor:zoom-in;
+    border-color: rgb(2, 2, 99);
+}  
+pro2{
+   box-shadow: 4px 4px 4px  skyblue;  
+}
+p{
+    font-size: 50px;
+}
