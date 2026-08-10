@@ -1,0 +1,126 @@
+body{
+    padding: 0;
+    margin:0;
+    background-color: rgba(14, 28, 1, 0.907);
+}
+.logo{
+    width:80px;
+}
+header{
+    
+    background-color:rgb(12, 237, 184);
+    height:90px;
+    padding: 10px;
+    display: flex;
+    text-align: center;
+}
+h1{
+    margin-top:30px;
+    margin-left: 10px;
+    color: orange;
+}
+ul{
+    margin-top:1.5%;
+    margin-left:20%;
+    list-style-type: none;
+    color:white;
+}
+li{
+    display: inline;
+    padding-right:30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:large;
+    cursor: pointer;
+    font-size: 30px;
+}
+h5{
+    background-color: aliceblue;
+    text-align: center;
+}
+p{
+    color: wheat;
+    text-align: center;
+}
+button{
+    text-align: center;
+    background-color: blue;
+}
+.para1{
+    text-align: center;
+    background-color: rgba(12, 7, 1, 0.736);
+    padding: 30px;
+}
+.pro1{
+    width: 90%;
+    text-align: center;
+    padding: 30px;
+    margin:20px;
+    border: 2px solid;
+    border-radius: 40px;
+    cursor:zoom-in;
+    border-color: rgb(169, 198, 184);
+    }
+.pro1:hover{
+    box-shadow: 4px 4px 4px  skyblue;
+}
+.j{
+    font-size:70px;
+    color: aliceblue;
+}
+.c{
+    color: aliceblue;
+}
+.z{
+    color: rgb(23, 23, 1);
+    background-color: rgb(240, 144, 8);
+    padding: 20px;
+    border: 2px solid;
+    border-radius: 20px;
+    font-size: 60px;
+    height: 50%;
+     border: 2px solid;
+    border-radius: 40px;
+     cursor:zoom-in;
+    border-color: rgb(169, 198, 184)
+}
+.x:hover{
+    box-shadow: 4px 4px 4px  skyblue;
+}
+.x{
+    text-align: left;
+    font-size: 40px;
+}
+.pro2{
+    text-align:center;
+    font-size: 50%;
+    padding: 50px;
+    margin:20px;
+    cursor:zoom-in;
+    border-color: rgb(169, 198, 184);
+    display:inline flex;
+    width: 10%;
+    height: 300px;
+    }
+
+.i{
+text-align: center;
+    padding: 30px;
+    margin:20px;
+    border: 2px solid;
+    border-radius: 40px;
+    cursor:zoom-in;
+    border-color: rgb(169, 198, 184);
+    }
+.pro1:hover{
+    box-shadow: 4px 4px 4px  skyblue;
+}
+.o{
+    text-align: left;
+    text-align: center;
+    padding: 30px;
+    margin:20px;
+    border: 2px solid;
+    border-radius: 40px;
+    cursor:zoom-in;
+    border-color: rgb(169, 198, 184);
+}

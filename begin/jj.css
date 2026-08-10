@@ -1,0 +1,8 @@
+/* Styling for Program Card Images */
+.card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /* Keeps image proportions perfect without stretching */
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
